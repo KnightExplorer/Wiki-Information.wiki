@@ -30,7 +30,7 @@ cd data
 wget ftp://ftp.ncbi.nih.gov/blast/db/FASTA/nt.gz
 gunzip -dc nt.gz > nt.fasta
 ```
-![](https://github.com/PathoScope/PathoScope/blob/master/images/patho_fig6.png)
+![](https://github.com/KnightExplorer/PathoScope/blob/master/images/patho_fig6.png)
 
 Now, you should have a file named nt.fasta within the pathoscope2/data directory. Our next step is collecting sequence data that matches viruses (Taxonomy ID 10239) so that we create a _target library_.
 ### 2.1 Let’s try using a MySQL database first (OPTIONAL)...
