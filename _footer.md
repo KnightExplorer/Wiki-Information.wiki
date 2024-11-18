@@ -18,3 +18,5 @@
 * [PathoReport](https://github.com/KnightExplorer/Wiki-Information/wiki/PathoReport)
 * [PathoQC and optional modules](https://github.com/KnightExplorer/Wiki-Information/wiki/Optional-Modules)
 * [Run Times](https://github.com/KnightExplorer/Wiki-Information/wiki/Run-Times)
+#### 5. Support
+* [Support](https://github.com/KnightExplorer/Wiki-Information/wiki/Support)
